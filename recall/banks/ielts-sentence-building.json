@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "ielts-sentence-building",
+  "title": "IELTS Grammar: Building Sophisticated Sentences",
+  "sources": [
+    "IELTS-focused grammar discussion, 17 December 2026"
+  ],
+  "questions": [
+    {
+      "id": "find-core",
+      "concept": "Sentence structure",
+      "type": "free",
+      "task": "recall",
+      "prompt": "Strip this sentence to its grammatical core: Once the system improves, services that previously seemed unreliable become accessible and, increasingly, predictable.",
+      "hint": "Remove the introductory condition, the description attached to the subject and the optional emphasis.",
+      "modelAnswer": "Services become accessible and predictable. Subject: services. Main verb: become. Complements: accessible and predictable.",
+      "criteria": [
+        "Retains services as subject",
+        "Retains become as main verb",
+        "Retains both adjective complements"
+      ]
+    },
+    {
+      "id": "clause-comma",
+      "concept": "Clause boundaries",
+      "type": "free",
+      "task": "mechanism",
+      "prompt": "Why is the comma correct in 'Once public transport improves, journeys that previously seemed inconvenient become manageable', but a comma before 'become' would normally be wrong?",
+      "hint": "Identify where the introductory clause ends and where the main subject ends.",
+      "modelAnswer": "The first comma separates the introductory subordinate clause from the main clause. 'Journeys that previously seemed inconvenient' is the whole subject; a comma after it would wrongly separate the subject from its main verb.",
+      "criteria": [
+        "Distinguishes subordinate and main clause",
+        "Identifies the entire subject including the relative clause",
+        "Does not separate subject from main verb"
+      ]
+    },
+    {
+      "id": "linking-adjective",
+      "concept": "Linking verbs",
+      "type": "choice",
+      "task": "application",
+      "prompt": "Choose the grammatical sentence in which the final word describes the service itself.",
+      "hint": "Ask whether the blank describes the subject or how an action happens.",
+      "options": [
+        {
+          "id": "a",
+          "text": "The service became reliably."
+        },
+        {
+          "id": "b",
+          "text": "The service became reliable."
+        },
+        {
+          "id": "c",
+          "text": "The service became reliability."
+        }
+      ],
+      "correctIds": [
+        "b"
+      ],
+      "modelAnswer": "The service became reliable. Become is a linking verb, and reliable is an adjective describing the subject. Reliably is an adverb.",
+      "criteria": [
+        "Selects b"
+      ]
+    },
+    {
+      "id": "time-clause",
+      "concept": "Tense",
+      "type": "free",
+      "task": "prediction",
+      "prompt": "Rewrite this as a specific past experience: 'Once I understand the rules, the task becomes manageable.' Does 'once' itself require the past tense?",
+      "hint": "Change the time of the events rather than the meaning of once.",
+      "modelAnswer": "Once I understood the rules, the task became manageable. Once does not force past tense; a general principle can use present tense, and a past experience can use past tense.",
+      "criteria": [
+        "Uses understood and became",
+        "Explains that once does not determine past tense"
+      ]
+    },
+    {
+      "id": "passive-meaning",
+      "concept": "Passive voice and modality",
+      "type": "free",
+      "task": "mechanism",
+      "prompt": "Explain the difference between 'Knowledge is transferable', 'Knowledge was transferred' and 'Knowledge could have been transferred'.",
+      "hint": "Distinguish a property, an event and a possibility.",
+      "modelAnswer": "Transferable describes capability. Was transferred reports a past event. Could have been transferred describes a past possibility, not necessarily an event that occurred. Transferred is a past participle; the auxiliaries determine tense, voice and modality.",
+      "criteria": [
+        "Distinguishes capability from actual past event",
+        "Recognises past possibility does not establish an event",
+        "Distinguishes participle from past tense"
+      ]
+    },
+    {
+      "id": "optional-emphasis",
+      "concept": "Parenthetical punctuation",
+      "type": "free",
+      "task": "application",
+      "prompt": "Punctuate this sentence to give 'increasingly' deliberate emphasis without changing the basic statement: 'The services become affordable and increasingly accessible.'",
+      "hint": "Isolate the optional insertion, not the subject or main verb.",
+      "modelAnswer": "The services become affordable and, increasingly, accessible. The paired commas create a parenthetical pause; they are optional, and the unpunctuated version is also grammatical.",
+      "criteria": [
+        "Places paired commas around increasingly",
+        "Retains the basic sentence",
+        "Recognises that punctuation is an optional stylistic choice"
+      ]
+    },
+    {
+      "id": "reference-words",
+      "concept": "Reference and determiners",
+      "type": "free",
+      "task": "mechanism",
+      "prompt": "After explaining a set of rules, you write 'Once you understand those rules, properties become predictable.' Could you replace 'those' with 'these' or 'properties' with 'the properties'? What changes?",
+      "hint": "Consider distance in the discussion and whether the nouns are identifiable.",
+      "modelAnswer": "Yes, both changes can be grammatical. These can present the rules as currently in focus; those can point back to rules already discussed. Bare properties is general, whereas the properties refers to an identifiable set. Paragraph boundaries do not dictate the choice.",
+      "criteria": [
+        "Recognises both demonstratives can work",
+        "Explains difference in discourse focus rather than a rigid paragraph rule",
+        "Distinguishes general reference from a specific identifiable set"
+      ]
+    },
+    {
+      "id": "construct-expand-refine",
+      "concept": "Sentence construction",
+      "type": "free",
+      "task": "reconstruction",
+      "prompt": "Start with 'Information becomes accessible.' Expand it to describe previously restricted information, add a condition involving the release of documents, and add a second adjective complement. Keep the meaning clear.",
+      "hint": "Build the core first, then expand the subject, introduce the condition and refine the complement.",
+      "modelAnswer": "Once the documents are released, information that was previously restricted becomes accessible and useful. The optionally more emphatic version is: Once the documents are released, information that was previously restricted becomes accessible and, increasingly, useful.",
+      "criteria": [
+        "Uses a complete core with information and becomes",
+        "Extends the subject with a relative clause",
+        "Introduces a complete condition followed by a comma",
+        "Adds a second adjective complement without separating subject and verb",
+        "Preserves clear meaning and avoids redundant decoration"
+      ]
+    }
+  ]
+}

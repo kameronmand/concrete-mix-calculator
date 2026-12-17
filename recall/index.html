@@ -1,7 +1,7 @@
-<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; worker-src 'self'; manifest-src 'self'; img-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline'"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon.png"><meta name="theme-color" content="#096d65"><meta name="apple-mobile-web-app-capable" content="yes"><title>Recall · Practice player</title>
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; worker-src 'self'; connect-src 'self'; manifest-src 'self'; img-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline'"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon.png"><meta name="theme-color" content="#096d65"><meta name="apple-mobile-web-app-capable" content="yes"><title>Recall · Practice player</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f3f5f2;color:#193637;font:17px/1.55 system-ui}header,main{max-width:790px;margin:auto;padding:22px}header,.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header b{font-size:24px;letter-spacing:-1px}b span,small{color:#08776e}small{font-size:14px;font-weight:600}article{background:white;padding:clamp(18px,5vw,40px);border:1px solid #dae3df;border-radius:20px;box-shadow:0 6px 24px #173b3610;margin-top:16px}button,textarea,select,input{font:inherit;color:inherit;border:1px solid #cad8d3;background:white;padding:11px 15px;border-radius:11px;max-width:100%}button{cursor:pointer;font-weight:600;font-size:15px}button:hover{border-color:#08776e;background:#e9f6f1}.primary,.primary:hover,.selected{background:#096d65;color:white}h1{font-size:clamp(21px,4vw,28px);line-height:1.35;letter-spacing:-.5px;margin:14px 0 22px}h2{font-size:19px}textarea{width:100%;min-height:140px;resize:vertical}textarea:focus{outline:2px solid teal}#track{display:flex;gap:4px;margin-top:14px}i{height:6px;background:#d9e3de;flex:1;border-radius:4px}i.on{background:#168278}summary{cursor:pointer;color:#08776e;font-weight:600}details,.row{margin:15px 0}svg{display:block;width:100%;max-height:300px;margin:12px auto}section{background:#edf7f3;padding:16px;border-radius:12px;margin:18px 0}p{white-space:pre-wrap;overflow-wrap:anywhere}.opt{display:block;width:100%;text-align:left;margin:7px 0}#error{color:#a44323}footer{font-size:14px;color:#59706b;margin-top:18px} @media print{header,button,footer,#track{display:none}article{border:0;box-shadow:none}section{break-inside:avoid}}
-</style><header><b><span>◈</span> Recall</b><button id=openFile>Open JSON</button><input type=file hidden id=file accept=".json,application/json"></header>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f2;color:#193637;font:17px/1.55 system-ui}header,main{max-width:790px;margin:auto;padding:22px}header,.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header b{font-size:24px;letter-spacing:-1px}b span,small{color:#08776e}small{font-size:14px;font-weight:600}article{background:white;padding:clamp(18px,5vw,40px);border:1px solid #dae3df;border-radius:20px;box-shadow:0 6px 24px #173b3610;margin-top:16px}button,textarea,select,input{font:inherit;color:inherit;border:1px solid #cad8d3;background:white;padding:11px 15px;border-radius:11px;max-width:100%}button{cursor:pointer;font-weight:600;font-size:15px}button:disabled{cursor:default;opacity:.5}button:hover{border-color:#08776e;background:#e9f6f1}.primary,.primary:hover,.selected{background:#096d65;color:white}h1{font-size:clamp(21px,4vw,28px);line-height:1.35;letter-spacing:-.5px;margin:14px 0 22px}h2{font-size:19px}textarea{width:100%;min-height:140px;resize:vertical}textarea:focus{outline:2px solid teal}#track{display:flex;gap:4px;margin-top:14px}i{height:6px;background:#d9e3de;flex:1;border-radius:4px}i.on{background:#168278}summary{cursor:pointer;color:#08776e;font-weight:600}details,.row{margin:15px 0}svg{display:block;width:100%;max-height:300px;margin:12px auto}section{background:#edf7f3;padding:16px;border-radius:12px;margin:18px 0}p{white-space:pre-wrap;overflow-wrap:anywhere}.opt{display:block;width:100%;text-align:left;margin:7px 0}#error{color:#a44323}footer{font-size:14px;color:#59706b;margin-top:18px}#bankSearch,#bankSelect{width:100%;margin:8px 0}#bankSelect{white-space:normal}#catalogStatus{font-size:14px;color:#59706b;margin:8px 0}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #08776e;outline-offset:2px} @media print{header,button,footer,#track{display:none}article{border:0;box-shadow:none}section{break-inside:avoid}}
+</style><header><b><span>◈</span> Recall</b><div class="row"><button id=library>Library</button><button id=openFile>Open JSON</button></div><input type=file hidden id=file accept=".json,application/json"></header>
 <main><div id=error role=alert></div><div id=title></div><div id=track></div><article id=card></article><footer><span id="offline">Preparing offline mode…</span> · Answers stay in this tab. Save your review before closing.</footer></main>
 <script>
 let bank=null,index=0,results=[],q,started,answer,used,locked,selection
@@ -9,7 +9,11 @@ const $=s=>document.getElementById(s),card=$('card')
 function add(tag,t='',parent=card,cls=''){let e=document.createElement(tag);e.textContent=t;e.className=cls;parent.append(e);return e}
 function btn(t,f,p=card,c=''){let e=add('button',t,p,c);e.onclick=f;return e}
 $('openFile').onclick=()=>$('file').click()
-$('file').onchange=async e=>{let f=e.target.files[0];if(!f)return;e.target.value='';try{let b=JSON.parse((await f.text()).replace(/^\uFEFF/,''));if(!Array.isArray(b.questions)||!b.questions.length||!b.questions.every(x=>x&&typeof x.prompt==='string'&&typeof x.modelAnswer==='string'&&(!x.diagram||Array.isArray(x.diagram.shapes))&&(!['choice','order'].includes(x.type)||Array.isArray(x.options))))throw Error();if((results.length||answer)&&!confirm('Replace this session and clear its answers?'))return;bank=b;reset()}catch{$('error').textContent='Could not open that bank. Choose a Knowledge Consolidator JSON file with prompts and model answers.'}}
+function validBank(b){return b&&Array.isArray(b.questions)&&b.questions.length>0&&b.questions.every(x=>x&&typeof x.prompt==='string'&&typeof x.modelAnswer==='string'&&(!x.diagram||Array.isArray(x.diagram.shapes))&&(!['choice','order'].includes(x.type)||(Array.isArray(x.options)&&Array.isArray(x.correctIds)))&&(x.type!=='hotspot'||Array.isArray(x.targetIds)))}
+function mayReplace(){return !(bank&&(results.length||answer))||confirm('Replace this session and clear its answers?')}
+function startBank(b){bank=b;reset()}
+$('file').onchange=async e=>{let f=e.target.files[0];if(!f)return;e.target.value='';try{let b=JSON.parse((await f.text()).replace(/^\uFEFF/,''));if(!validBank(b))throw Error();if(!mayReplace())return;startBank(b)}catch{$('error').textContent='Could not open that bank. Choose a Knowledge Consolidator JSON file with prompts and model answers.'}}
+$('library').onclick=()=>{if(!mayReplace())return;bank=null;index=0;results=[];answer='';home()}
 function reset(){index=0;results=[];$('error').textContent='';show()}
 function draw(d){let make=k=>document.createElementNS('http://www.w3.org/2000/svg',k),svg=make('svg');svg.setAttribute('viewBox',[0,0,+d.width,+d.height].join(' '));svg.setAttribute('aria-label',d.alt||'Question diagram');card.append(svg);for(let s of d.shapes){if(!s||!['circle','rect','line','text'].includes(s.kind))continue;let el=make(s.kind);for(let k of ['x','y','x1','x2','y1','y2','cx','cy','r','width','height'])if(Number.isFinite(s[k]))el.setAttribute(k,s[k]);for(let k of ['fill','stroke'])if(/^(none|#[a-f0-9]{6})$/i.test(s[k]))el.setAttribute(k,s[k]);if(s.kind==='text')el.textContent=s.text;if(s.kind==='line')el.setAttribute('stroke-width',2);if(q.type==='hotspot'){el.style.cursor='pointer';el.onclick=()=>{if(!locked){selection=[s.id];answer=s.id;$('picked').textContent='Selected '+s.id}}}svg.append(el)}}
 function show(){card.replaceChildren();$('title').textContent=bank.title||'Practice';$('track').replaceChildren();bank.questions.forEach((_,j)=>add('i','',$('track'),j<=index?'on':''));q=bank.questions[index];if(!q)return finish();answer='';used=locked=false;selection=[];let row=add('div','',card,'row');add('small','Question '+(index+1)+' of '+bank.questions.length,row);add('small',q.task||'Recall',row);add('h1',q.prompt);if(q.diagram)draw(q.diagram)
@@ -24,11 +28,67 @@ if(q.type==='numeric')correct=!!answer.trim()&&Math.abs(Number(answer)-q.value)<
 if(['choice','order'].includes(q.type))correct=JSON.stringify(selection)===JSON.stringify(q.correctIds)
 if(q.type==='hotspot')correct=selection.length>0&&q.targetIds.includes(selection[0])
 add('small',correct===null?'Model answer':correct?'Correct':'Review this answer',box);add('p',q.modelAnswer,box);let ul=add('ul','',box);if(Array.isArray(q.criteria))q.criteria.forEach(c=>add('li',c,ul));let row=add('div','',card,'row');if(correct===null){add('small','How did you do?',box);['Revisit','Partial','Got it'].forEach(m=>btn(m,()=>record(m),row,m==='Got it'?'primary':''))}else btn('Continue',()=>record(correct?'Got it':'Revisit'),row,'primary');row.scrollIntoView({block:'nearest'})}
-function finish(){add('small','Session review');add('h1',results.filter(r=>r.mark==='Got it'&&!r.used).length+' of '+results.length+' correct without hints');let row=add('div','',card,'row');btn('Print / Save PDF',()=>print(),row,'primary');btn('Start again',reset,row);results.forEach((r,j)=>{let box=add('section');add('small',(j+1)+' · '+r.mark+(r.used?' · Hint used':'')+' · '+r.seconds+'s',box);add('h2',r.q.prompt,box);add('p','Your answer — '+(r.answer||'—'),box);add('p','Model — '+r.q.modelAnswer,box)})}
-add('small','KNOWLEDGE CONSOLIDATOR')
-add('h1','Choose a question bank')
-add('p','Open a JSON file from your device. Your questions and answers stay here.')
-btn('Choose JSON file',()=>$('file').click(),card,'primary')
+function finish(){add('small','Session review');add('h1',results.filter(r=>r.mark==='Got it'&&!r.used).length+' of '+results.length+' correct without hints');let row=add('div','',card,'row');btn('Print / Save PDF',()=>print(),row,'primary');btn('Start again',reset,row);btn('Bank library',()=>{bank=null;results=[];answer='';home()},row);results.forEach((r,j)=>{let box=add('section');add('small',(j+1)+' · '+r.mark+(r.used?' · Hint used':'')+' · '+r.seconds+'s',box);add('h2',r.q.prompt,box);add('p','Your answer — '+(r.answer||'—'),box);add('p','Model — '+r.q.modelAnswer,box)})}
+const dataCache='km-recall-banks-v1';
+const bankBase=new URL('./banks/',document.baseURI);
+const fileName=/^[a-z0-9][a-z0-9-]*\.json$/;
+const cleanStrings=a=>Array.isArray(a)?a.filter(x=>typeof x==='string'):[];
+function validCatalog(c){return c&&c.catalogVersion==='1.0'&&Array.isArray(c.banks)&&c.banks.every(x=>x&&typeof x.bankId==='string'&&typeof x.title==='string'&&fileName.test(x.file)&&x.file===x.bankId+'.json'&&x.file!=='index.json'&&Number.isInteger(x.questionCount)&&x.questionCount>0)&&new Set(c.banks.map(x=>x.bankId)).size===c.banks.length}
+async function cachedResponse(url){try{return await (await caches.open(dataCache)).match(url)}catch{return null}}
+async function getData(url,validate){
+ let response;
+ try{response=await fetch(url,{cache:'no-store'});if(!response.ok)throw Error('HTTP '+response.status);let value=await response.clone().json();if(!validate(value))throw Error('Invalid data');let stored=false;try{await (await caches.open(dataCache)).put(url,response);stored=true}catch{}return {value,stored,fromCache:false}}
+ catch(e){let old=await cachedResponse(url);if(old){let value=await old.json();if(validate(value))return {value,stored:true,fromCache:true}}throw e}
+}
+let libraryGeneration=0;
+async function home(){
+ let generation=++libraryGeneration;
+ card.replaceChildren();$('title').textContent='';$('track').replaceChildren();$('error').textContent='';
+ add('h1','Question bank library');
+ let search=add('input');search.id='bankSearch';search.type='search';search.placeholder='Search topics…';search.setAttribute('aria-label','Search topics');search.disabled=true;
+ let select=add('select');select.id='bankSelect';select.setAttribute('aria-label','Choose question bank');select.disabled=true;
+ let catalogStatus=add('p','Loading catalogue…');catalogStatus.id='catalogStatus';catalogStatus.setAttribute('role','status');
+ let bar=add('div','',card,'row');
+ let open=btn('Start practice',()=>loadSelected(true),bar,'primary');open.disabled=true;
+ let save=btn('Save offline',()=>loadSelected(false),bar);save.disabled=true;
+ let refresh=btn('Refresh',()=>home(),bar);refresh.disabled=true;
+ add('p','Your saved banks can be used without internet on this device.');
+ btn('Open local JSON',()=>$('file').click(),card);
+ let entries=[],saved=new Set(),loading=false,offlineCatalog=false;
+ function active(){return generation===libraryGeneration&&!bank}
+ function updateSelection(){
+  if(!active())return;
+  let entry=entries.find(x=>x.bankId===select.value),shown=!!entry;
+  open.disabled=save.disabled=!shown||loading;
+  save.textContent=entry&&saved.has(entry.bankId)?'Saved offline':'Save offline';
+  if(entry&&saved.has(entry.bankId))save.disabled=true;
+  if(entry){catalogStatus.textContent=(offlineCatalog?'Cached catalogue · ':'')+entry.questionCount+' questions'+(saved.has(entry.bankId)?' · Available offline':'')+(navigator.onLine||saved.has(entry.bankId)?'':' · Internet needed to open')}
+  else catalogStatus.textContent=entries.length?'No matching banks.':'No banks available yet.';
+ }
+ function renderOptions(){
+  let before=select.value;select.replaceChildren();
+  let terms=search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+  let filtered=entries.filter(x=>{let hay=[x.title,x.bankId,...cleanStrings(x.tags),...cleanStrings(x.concepts)].join(' ').toLowerCase();return terms.every(t=>hay.includes(t))});
+  if(!filtered.length){let opt=add('option','No matching banks',select);opt.value=''}
+  else for(let entry of filtered){let opt=add('option',entry.title+' · '+entry.questionCount+' questions'+(saved.has(entry.bankId)?' · Offline':''),select);opt.value=entry.bankId}
+  if(filtered.some(x=>x.bankId===before))select.value=before;
+  select.disabled=!filtered.length;updateSelection()
+ }
+ async function loadSelected(start){
+  let entry=entries.find(x=>x.bankId===select.value);if(!entry||loading)return;
+  loading=true;search.disabled=select.disabled=refresh.disabled=true;updateSelection();catalogStatus.textContent='Opening bank…';
+  try{let r=await getData(new URL(entry.file,bankBase).href,b=>validBank(b)&&b.bankId===entry.bankId);if(!active())return;if(r.stored)saved.add(entry.bankId);
+   if(start){startBank(r.value);return}
+   loading=false;search.disabled=refresh.disabled=false;renderOptions();catalogStatus.textContent=r.stored?'Saved for offline use on this device.':'Bank loaded, but offline storage is unavailable on this device.'}
+  catch(e){if(!active())return;loading=false;search.disabled=refresh.disabled=false;renderOptions();catalogStatus.textContent='Could not open this bank. Try again online or open a local JSON file.'}
+ }
+ search.oninput=renderOptions;select.onchange=updateSelection;
+ try{let r=await getData(new URL('index.json',bankBase).href,validCatalog);if(!active())return;entries=r.value.banks;offlineCatalog=r.fromCache;
+  entries.sort((a,b)=>a.title.localeCompare(b.title));await Promise.all(entries.map(async x=>{if(await cachedResponse(new URL(x.file,bankBase).href))saved.add(x.bankId)}));if(!active())return;
+  search.disabled=refresh.disabled=false;renderOptions()}
+ catch(e){if(!active())return;refresh.disabled=false;catalogStatus.textContent='Catalogue unavailable. Reconnect and refresh, or open a local JSON file.'}
+}
+home()
 const statusEl=$('offline')
 statusEl.textContent='Online only'
 if('serviceWorker' in navigator){

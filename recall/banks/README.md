@@ -1,0 +1,6 @@
+# Recall question bank catalogue
+Public educational banks only. No private conversation URLs, identifying/sensitive content, or learner progress.
+- Bank files: `<bankId>.json`, Academy question bank schema 1.0. The stable bankId and question IDs provide continuity for later review. Existing question files do not need any new fields.
+- `index.json`: catalogueVersion 1.0 is spelled `catalogVersion`; each entry has `bankId`, `file`, `title`, `questionCount`, `concepts` (distinct question concept strings) and optional `tags` (array of strings). The file must equal bankId + ".json". The player searches title, bankId, concept labels and optional tags.
+- To publish a bank, validate the file, add or deliberately revise its catalogue entry, and commit the bank and updated index.json together. Never overwrite a different bank or discard existing catalogue entries. A new bank with an existing ID and different content needs a unique ID unless explicitly revising an existing one. Use repository history and a non-force branch update to avoid lost concurrent additions.
+- Recall reads the catalogue from the deployed site, not a GitHub API. A manually added file must also be listed in the catalogue. Banks opened or saved online are cached locally for offline practice. No private progress belongs here.

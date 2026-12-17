@@ -1,0 +1,912 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "metal-crystals-and-grain-boundaries",
+  "title": "Metals: from atomic bonding to grain structure",
+  "sources": [
+    "Current learning conversation: metallic bonding, crystal nucleation and grain boundaries (December 2026)."
+  ],
+  "questions": [
+    {
+      "id": "why-crystals",
+      "concept": "Atomic order",
+      "type": "free",
+      "task": "mechanism",
+      "prompt": "Why does molten pure iron tend to form an ordered, repeating atomic arrangement as it cools, rather than freezing randomly?",
+      "hint": "Consider whether different arrangements of the same atoms are equally favourable.",
+      "modelAnswer": "Below the melting point, an ordered solid can have a lower free energy than the liquid. Atom interactions favour certain spacings and geometries; repeating these locally favourable arrangements produces a crystal lattice. A disordered solid can still be trapped under some conditions.",
+      "criteria": [
+        "Explains that interatomic interactions favour particular arrangements",
+        "Connects crystallization to lower free energy under suitable conditions",
+        "Recognizes that a crystal is a repeating arrangement, not separate molecules"
+      ]
+    },
+    {
+      "id": "one-crystal-or-many",
+      "concept": "Solidification",
+      "type": "free",
+      "task": "prediction",
+      "prompt": "If a perfectly pure molten metal solidifies in a mould, what determines whether it becomes one enormous crystal or many smaller ones?",
+      "hint": "Think about where solidification begins, before the entire mould is solid.",
+      "modelAnswer": "Crystals nucleate at one or several sites and grow by incorporating atoms. Independent nuclei usually have different orientations. Where their growing lattices meet, grain boundaries form. If one crystal is made to grow through the entire sample without competing nucleation, a single crystal is possible.",
+      "criteria": [
+        "Identifies independent nucleation and growth",
+        "Explains the role of different orientations and growth fronts meeting",
+        "Recognizes that a single crystal is possible and grain size is not fixed by chemistry"
+      ]
+    },
+    {
+      "id": "interface-atomic-structure",
+      "concept": "Grain boundary",
+      "type": "free",
+      "task": "reconstruction",
+      "prompt": "Both sides of this diagram consist of the same element. At their interface, why does the regular atomic pattern change, and what holds the material together there?",
+      "hint": "Compare the directions of the repeating patterns on either side.",
+      "modelAnswer": "The two ordered lattices have different orientations. They cannot all occupy the same repeating positions at their junction, so atoms rearrange locally into a less regular interface. Bonds continue across the boundary: it is normally neither a crack nor an adhesive layer. The boundary has excess free energy.",
+      "criteria": [
+        "Identifies crystallographic misorientation",
+        "Explains local atomic rearrangement",
+        "States that bonding continues across the boundary, not a physical gap"
+      ],
+      "diagram": {
+        "width": 285,
+        "height": 132,
+        "alt": "Schematic of identical atoms in two differently oriented repeating arrays that meet in a narrow, irregular region. Not a specific iron lattice.",
+        "shapes": [
+          {
+            "id": "atom-1",
+            "kind": "circle",
+            "cx": 20,
+            "cy": 20,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-2",
+            "kind": "circle",
+            "cx": 38,
+            "cy": 20,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-3",
+            "kind": "circle",
+            "cx": 56,
+            "cy": 20,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-4",
+            "kind": "circle",
+            "cx": 74,
+            "cy": 20,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-5",
+            "kind": "circle",
+            "cx": 92,
+            "cy": 20,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-6",
+            "kind": "circle",
+            "cx": 110,
+            "cy": 20,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-7",
+            "kind": "circle",
+            "cx": 128,
+            "cy": 20,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-8",
+            "kind": "circle",
+            "cx": 20,
+            "cy": 38,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-9",
+            "kind": "circle",
+            "cx": 38,
+            "cy": 38,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-10",
+            "kind": "circle",
+            "cx": 56,
+            "cy": 38,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-11",
+            "kind": "circle",
+            "cx": 74,
+            "cy": 38,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-12",
+            "kind": "circle",
+            "cx": 92,
+            "cy": 38,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-13",
+            "kind": "circle",
+            "cx": 110,
+            "cy": 38,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-14",
+            "kind": "circle",
+            "cx": 128,
+            "cy": 38,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-15",
+            "kind": "circle",
+            "cx": 20,
+            "cy": 56,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-16",
+            "kind": "circle",
+            "cx": 38,
+            "cy": 56,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-17",
+            "kind": "circle",
+            "cx": 56,
+            "cy": 56,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-18",
+            "kind": "circle",
+            "cx": 74,
+            "cy": 56,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-19",
+            "kind": "circle",
+            "cx": 92,
+            "cy": 56,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-20",
+            "kind": "circle",
+            "cx": 110,
+            "cy": 56,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-21",
+            "kind": "circle",
+            "cx": 128,
+            "cy": 56,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-22",
+            "kind": "circle",
+            "cx": 20,
+            "cy": 74,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-23",
+            "kind": "circle",
+            "cx": 38,
+            "cy": 74,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-24",
+            "kind": "circle",
+            "cx": 56,
+            "cy": 74,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-25",
+            "kind": "circle",
+            "cx": 74,
+            "cy": 74,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-26",
+            "kind": "circle",
+            "cx": 92,
+            "cy": 74,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-27",
+            "kind": "circle",
+            "cx": 110,
+            "cy": 74,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-28",
+            "kind": "circle",
+            "cx": 128,
+            "cy": 74,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-29",
+            "kind": "circle",
+            "cx": 20,
+            "cy": 92,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-30",
+            "kind": "circle",
+            "cx": 38,
+            "cy": 92,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-31",
+            "kind": "circle",
+            "cx": 56,
+            "cy": 92,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-32",
+            "kind": "circle",
+            "cx": 74,
+            "cy": 92,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-33",
+            "kind": "circle",
+            "cx": 92,
+            "cy": 92,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-34",
+            "kind": "circle",
+            "cx": 110,
+            "cy": 92,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-35",
+            "kind": "circle",
+            "cx": 128,
+            "cy": 92,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-36",
+            "kind": "circle",
+            "cx": 20,
+            "cy": 110,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-37",
+            "kind": "circle",
+            "cx": 38,
+            "cy": 110,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-38",
+            "kind": "circle",
+            "cx": 56,
+            "cy": 110,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-39",
+            "kind": "circle",
+            "cx": 74,
+            "cy": 110,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-40",
+            "kind": "circle",
+            "cx": 92,
+            "cy": 110,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-41",
+            "kind": "circle",
+            "cx": 110,
+            "cy": 110,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-42",
+            "kind": "circle",
+            "cx": 128,
+            "cy": 110,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-43",
+            "kind": "circle",
+            "cx": 157.5,
+            "cy": 23.08,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-44",
+            "kind": "circle",
+            "cx": 181.97,
+            "cy": 16.06,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-45",
+            "kind": "circle",
+            "cx": 173.24,
+            "cy": 31.8,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-46",
+            "kind": "circle",
+            "cx": 164.51,
+            "cy": 47.55,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-47",
+            "kind": "circle",
+            "cx": 155.79,
+            "cy": 63.29,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-48",
+            "kind": "circle",
+            "cx": 197.71,
+            "cy": 24.79,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-49",
+            "kind": "circle",
+            "cx": 188.98,
+            "cy": 40.53,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-50",
+            "kind": "circle",
+            "cx": 180.26,
+            "cy": 56.27,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-51",
+            "kind": "circle",
+            "cx": 171.53,
+            "cy": 72.02,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-52",
+            "kind": "circle",
+            "cx": 162.8,
+            "cy": 87.76,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-53",
+            "kind": "circle",
+            "cx": 154.08,
+            "cy": 103.5,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-54",
+            "kind": "circle",
+            "cx": 222.18,
+            "cy": 17.77,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-55",
+            "kind": "circle",
+            "cx": 213.45,
+            "cy": 33.51,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-56",
+            "kind": "circle",
+            "cx": 204.73,
+            "cy": 49.26,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-57",
+            "kind": "circle",
+            "cx": 196,
+            "cy": 65,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-58",
+            "kind": "circle",
+            "cx": 187.27,
+            "cy": 80.74,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-59",
+            "kind": "circle",
+            "cx": 178.55,
+            "cy": 96.49,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-60",
+            "kind": "circle",
+            "cx": 169.82,
+            "cy": 112.23,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-61",
+            "kind": "circle",
+            "cx": 237.92,
+            "cy": 26.5,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-62",
+            "kind": "circle",
+            "cx": 229.2,
+            "cy": 42.24,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-63",
+            "kind": "circle",
+            "cx": 220.47,
+            "cy": 57.98,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-64",
+            "kind": "circle",
+            "cx": 211.74,
+            "cy": 73.73,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-65",
+            "kind": "circle",
+            "cx": 203.02,
+            "cy": 89.47,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-66",
+            "kind": "circle",
+            "cx": 194.29,
+            "cy": 105.21,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-67",
+            "kind": "circle",
+            "cx": 262.39,
+            "cy": 19.48,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-68",
+            "kind": "circle",
+            "cx": 253.67,
+            "cy": 35.22,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-69",
+            "kind": "circle",
+            "cx": 244.94,
+            "cy": 50.97,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-70",
+            "kind": "circle",
+            "cx": 236.21,
+            "cy": 66.71,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-71",
+            "kind": "circle",
+            "cx": 227.49,
+            "cy": 82.45,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-72",
+            "kind": "circle",
+            "cx": 218.76,
+            "cy": 98.2,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-73",
+            "kind": "circle",
+            "cx": 210.03,
+            "cy": 113.94,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-74",
+            "kind": "circle",
+            "cx": 260.68,
+            "cy": 59.69,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-75",
+            "kind": "circle",
+            "cx": 251.96,
+            "cy": 75.44,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-76",
+            "kind": "circle",
+            "cx": 243.23,
+            "cy": 91.18,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-77",
+            "kind": "circle",
+            "cx": 234.5,
+            "cy": 106.92,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-78",
+            "kind": "circle",
+            "cx": 267.7,
+            "cy": 84.16,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-79",
+            "kind": "circle",
+            "cx": 258.97,
+            "cy": 99.91,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-80",
+            "kind": "circle",
+            "cx": 250.25,
+            "cy": 115.65,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-81",
+            "kind": "circle",
+            "cx": 137,
+            "cy": 15,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-82",
+            "kind": "circle",
+            "cx": 141,
+            "cy": 32,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-83",
+            "kind": "circle",
+            "cx": 136,
+            "cy": 49,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-84",
+            "kind": "circle",
+            "cx": 142,
+            "cy": 66,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-85",
+            "kind": "circle",
+            "cx": 137,
+            "cy": 83,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-86",
+            "kind": "circle",
+            "cx": 143,
+            "cy": 100,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          },
+          {
+            "id": "atom-87",
+            "kind": "circle",
+            "cx": 138,
+            "cy": 117,
+            "r": 5.2,
+            "fill": "#8297AC",
+            "stroke": "#496177"
+          }
+        ]
+      }
+    },
+    {
+      "id": "grain-boundary-movement",
+      "concept": "Grain growth",
+      "type": "free",
+      "task": "prediction",
+      "prompt": "A fine-grained piece of pure metal is held at an elevated temperature without melting. Why might its grains become larger?",
+      "hint": "Consider what the atoms can do more readily at higher temperatures.",
+      "modelAnswer": "Thermal activation enables atomic rearrangement and grain boundary migration. Boundaries have excess free energy; reducing their total area is favourable. Some grains grow while others shrink, provided the boundaries can move.",
+      "criteria": [
+        "Identifies increased atomic mobility or thermally activated boundary motion",
+        "Explains the tendency to reduce grain boundary energy",
+        "Explains that grains grow at the expense of others"
+      ]
+    },
+    {
+      "id": "seeing-grains",
+      "concept": "Metallography",
+      "type": "free",
+      "task": "application",
+      "prompt": "You polish and etch a piece of pure metal, then see neighbouring polygonal regions under an optical microscope. What are you actually seeing if the microscope cannot resolve individual atoms?",
+      "hint": "What could differ between chemically identical neighbouring regions?",
+      "modelAnswer": "Each grain contains many atoms sharing a crystallographic orientation. Boundaries and differently oriented grains may respond differently to etching or illumination, generating visible contrast. The microscope is showing grain-scale features rather than individual atomic lattices.",
+      "criteria": [
+        "Identifies a grain as a region of consistent lattice orientation",
+        "Connects visible contrast to etching or orientation-dependent response",
+        "Distinguishes grain-scale imaging from direct imaging of atoms"
+      ]
+    },
+    {
+      "id": "metallic-bond",
+      "concept": "Metallic bonding",
+      "type": "free",
+      "task": "mechanism",
+      "prompt": "How can a solid piece of pure iron hold itself together without being composed of discrete iron molecules?",
+      "hint": "Think about what happens to valence electrons when many metal atoms come together.",
+      "modelAnswer": "In the simplified metallic bonding model, positive atomic cores share delocalized valence electrons. Attraction between the cores and electron density, together with repulsive interactions, stabilizes a continuous lattice. Bonding is collective rather than confined to discrete iron molecules.",
+      "criteria": [
+        "Describes delocalized valence electrons",
+        "Connects their interaction with atomic cores to cohesion",
+        "Distinguishes collective metallic bonding from discrete molecules"
+      ]
+    },
+    {
+      "id": "metallic-glass",
+      "concept": "Amorphous solids",
+      "type": "free",
+      "task": "prediction",
+      "prompt": "A liquid alloy capable of glass formation is cooled so rapidly that it cannot organize into crystals. What kind of solid can result, and why?",
+      "hint": "Distinguish the energetically favoured arrangement from the time available to reach it.",
+      "modelAnswer": "An amorphous metallic glass can form. Atomic mobility is lost before nucleation and crystal growth can establish long-range order. Local atomic bonds and short-range order remain, despite the absence of a repeating long-range lattice.",
+      "criteria": [
+        "Identifies an amorphous or glassy metallic solid",
+        "Explains kinetic suppression of crystallization",
+        "Distinguishes local bonding from long-range periodic order"
+      ]
+    },
+    {
+      "id": "same-composition-different-strength",
+      "concept": "Mechanical properties",
+      "type": "free",
+      "task": "application",
+      "prompt": "Two ordinary polycrystalline steel samples have the same composition, phases and comparable defect state, but one has much finer grains. Which generally has the higher yield strength, and why?",
+      "hint": "Think about the defects that must move for a metal to deform plastically.",
+      "modelAnswer": "The finer-grained sample generally has higher yield strength in the conventional Hall–Petch regime. Its more closely spaced grain boundaries impede dislocation motion or slip transfer, requiring greater applied stress for plastic deformation.",
+      "criteria": [
+        "Identifies the finer-grained sample",
+        "Connects plastic deformation to dislocation motion",
+        "Explains the strengthening effect of more closely spaced grain boundaries"
+      ]
+    }
+  ]
+}
