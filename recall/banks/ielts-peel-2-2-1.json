@@ -1,0 +1,136 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "ielts-peel-2-2-1",
+  "title": "IELTS PEEL: Two Forward, Two Back, One Bridge",
+  "sources": [
+    "Original IELTS argument-development practice"
+  ],
+  "tags": [
+    "IELTS Writing",
+    "PEEL",
+    "Causal reasoning"
+  ],
+  "questions": [
+    {
+      "id": "reconstruct-method",
+      "concept": "Planning method",
+      "type": "free",
+      "task": "recall",
+      "prompt": "Before writing a PEEL paragraph, how would you use the 2–2–1 method to build a causal argument?",
+      "hint": "Start at the proposed action and at the desired outcome.",
+      "modelAnswer": "Identify the action and relevant goal. Think forward two effects from the action and backward two prerequisites from the goal. Connect the middle ideas with a plausible causal step; check every arrow before writing.",
+      "criteria": [
+        "Identifies action and goal",
+        "Works forwards and backwards",
+        "Explains the middle bridge and checks its logic"
+      ],
+      "timeSeconds": 30
+    },
+    {
+      "id": "flexible-hours",
+      "concept": "Causal chain",
+      "type": "free",
+      "task": "reconstruction",
+      "prompt": "Flexible working hours → higher workplace productivity. Build the 2–2–1 chain using keywords and arrows only.",
+      "hint": "Think about personal commitments at one end and how people perform their work at the other.",
+      "modelAnswer": "Flexible hours → fewer clashes with personal commitments → less stress → better concentration → more efficient work → higher productivity.",
+      "criteria": [
+        "Two plausible forward steps",
+        "Two plausible backwards steps from the goal",
+        "A credible causal bridge rather than a mere association"
+      ],
+      "timeSeconds": 45
+    },
+    {
+      "id": "later-lessons",
+      "concept": "Causal chain",
+      "type": "free",
+      "task": "application",
+      "prompt": "Later school start times → improved academic performance. Build a causal chain using the 2–2–1 method.",
+      "hint": "Consider what changes before school and what improves during learning.",
+      "modelAnswer": "Later starts → more opportunity for sleep → less fatigue → better attention in lessons → improved understanding and retention → better academic performance. This assumes students actually obtain more sleep.",
+      "criteria": [
+        "Distinguishes immediate effect from later benefit",
+        "Connects fatigue to attention or equivalent mechanism",
+        "Ends at academic performance without a large unsupported jump"
+      ],
+      "timeSeconds": 45
+    },
+    {
+      "id": "bridge-example",
+      "concept": "Illustrative examples",
+      "type": "free",
+      "task": "application",
+      "prompt": "Flexible hours reduce conflicts with personal commitments and stress. Lower stress may improve concentration. Write ONE concrete example showing that middle transition.",
+      "hint": "Imagine a particular worker with a recurring commitment.",
+      "modelAnswer": "For example, an employee who can finish in time to collect their child from school may concentrate on their work instead of worrying about childcare arrangements.",
+      "criteria": [
+        "Specific realistic person or situation",
+        "Demonstrates reduced stress/distraction leading to concentration",
+        "Does not merely repeat the general claim"
+      ],
+      "timeSeconds": 45
+    },
+    {
+      "id": "after-example",
+      "concept": "Consequence and link",
+      "type": "free",
+      "task": "application",
+      "prompt": "Example: A parent whose working hours accommodate school collection can focus on tasks rather than worrying about childcare. Write two sentences: the further consequence, then the link to workplace productivity.",
+      "hint": "What does improved focus allow an employee to accomplish?",
+      "modelAnswer": "With fewer distractions, employees can complete tasks more efficiently. As a result, flexible working arrangements can improve overall productivity.",
+      "criteria": [
+        "Consequence develops focus into work efficiency or equivalent",
+        "Link reaches the stated goal",
+        "Avoids repeating the example or introducing an unrelated argument"
+      ],
+      "timeSeconds": 45
+    },
+    {
+      "id": "missing-link",
+      "concept": "Causal validity",
+      "type": "free",
+      "task": "mechanism",
+      "prompt": "A learner writes: Free public transport → cheaper commuting → less traffic congestion. What is missing from the reasoning? Repair the chain.",
+      "hint": "Consider what commuters would need to do differently for road traffic to change.",
+      "modelAnswer": "Free public transport → lower cost of using buses/trains → some drivers switch to public transport → fewer private cars on roads → less congestion. The cost reduction alone does not guarantee less congestion.",
+      "criteria": [
+        "Identifies the missing behavioural change",
+        "Connects the change to fewer cars",
+        "Does not claim the outcome is guaranteed"
+      ],
+      "timeSeconds": 45
+    },
+    {
+      "id": "fresh-goal",
+      "concept": "Goal selection",
+      "type": "free",
+      "task": "application",
+      "prompt": "Public libraries should lend laptops to people who cannot afford computers. Choose ONE relevant ultimate goal and build a 2–2–1 argument towards it.",
+      "hint": "What could a person do with access to a computer that they cannot otherwise do easily?",
+      "modelAnswer": "Laptop loans → access to a computer → ability to complete online applications → apply for a wider range of jobs → better chance of finding employment → improved employment prospects. Alternatively, a chain leading to educational access is valid.",
+      "criteria": [
+        "Selects a specific relevant endpoint",
+        "Builds coherent forward and backward reasoning",
+        "Connects the two halves with a credible mechanism"
+      ],
+      "timeSeconds": 45
+    },
+    {
+      "id": "peel-transfer",
+      "concept": "Paragraph transfer",
+      "type": "free",
+      "task": "application",
+      "prompt": "Secure bicycle parking at workplaces → reduced road congestion. First plan a 2–2–1 chain in keywords, then write a short five-sentence paragraph using a concrete bridge example.",
+      "hint": "Start with what secure parking changes for cyclists; work backwards from fewer cars on the road.",
+      "modelAnswer": "Chain: secure parking → lower risk of bicycle theft → greater confidence in cycling → more employees choose bicycles → fewer car journeys → less congestion.\nParagraph: Employers can help reduce road congestion by providing secure bicycle parking. This reduces the risk of theft, making cycling a more attractive option. For example, an employee who previously drove because they feared losing their bicycle may now cycle to work. If more employees make this change, fewer cars will be needed for daily commutes. Consequently, secure bicycle parking could help reduce traffic congestion.",
+      "criteria": [
+        "Causal chain is planned before prose",
+        "Explanation covers initial effects",
+        "Example illustrates middle transition",
+        "Consequence develops the argument and link reaches the goal"
+      ],
+      "timeSeconds": 120
+    }
+  ]
+}
