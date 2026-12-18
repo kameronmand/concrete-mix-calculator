@@ -34,6 +34,26 @@
         "Mechanical properties"
       ],
       "tags": []
+    },
+    {
+      "bankId": "ielts-peel-2-2-1",
+      "file": "ielts-peel-2-2-1.json",
+      "title": "IELTS PEEL: Two Forward, Two Back, One Bridge",
+      "questionCount": 8,
+      "concepts": [
+        "Planning method",
+        "Causal chain",
+        "Illustrative examples",
+        "Consequence and link",
+        "Causal validity",
+        "Goal selection",
+        "Paragraph transfer"
+      ],
+      "tags": [
+        "IELTS Writing",
+        "PEEL",
+        "Causal reasoning"
+      ]
     }
   ]
 }
