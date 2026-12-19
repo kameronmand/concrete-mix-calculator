@@ -12,6 +12,12 @@
       "file": "ielts-barrier-removal-02.json",
       "title": "CAN — Barrier and removal",
       "questionCount": 30
+    },
+    {
+      "bankId": "ielts-enabling-sentence-03",
+      "file": "ielts-enabling-sentence-03.json",
+      "title": "CAN — Enabling sentence only",
+      "questionCount": 30
     }
   ]
 }
