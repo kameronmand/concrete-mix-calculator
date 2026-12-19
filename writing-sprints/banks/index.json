@@ -1,1 +1,17 @@
-{"catalogVersion":"1.0","banks":[{"bankId":"ielts-barrier-retrieval-01","file":"ielts-barrier-retrieval-01.json","title":"Barrier retrieval","questionCount":20}]}
+{
+  "catalogVersion": "1.0",
+  "banks": [
+    {
+      "bankId": "ielts-barrier-retrieval-01",
+      "file": "ielts-barrier-retrieval-01.json",
+      "title": "Barrier retrieval",
+      "questionCount": 20
+    },
+    {
+      "bankId": "ielts-barrier-removal-02",
+      "file": "ielts-barrier-removal-02.json",
+      "title": "CAN — Barrier and removal",
+      "questionCount": 30
+    }
+  ]
+}
