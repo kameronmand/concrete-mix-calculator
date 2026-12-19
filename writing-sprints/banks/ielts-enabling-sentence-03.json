@@ -1,0 +1,342 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "ielts-enabling-sentence-03",
+  "title": "CAN — Enabling sentence only",
+  "tags": [
+    "IELTS",
+    "Writing",
+    "CAN"
+  ],
+  "questions": [
+    {
+      "id": "enable-1",
+      "type": "free",
+      "prompt": "Proposal: Schools should provide free textbooks.\n\nBarrier: Students from low-income families may struggle to afford textbooks.",
+      "frame": "Providing X enables Y to Z.",
+      "timeSeconds": 30,
+      "criteria": [
+        "Reverse the supplied barrier.",
+        "Write one enabling sentence only."
+      ]
+    },
+    {
+      "id": "enable-2",
+      "type": "free",
+      "prompt": "Proposal: Cities should install pedestrian crossings.\n\nBarrier: Pedestrians may struggle to cross busy roads safely.",
+      "frame": "Providing X enables Y to Z.",
+      "timeSeconds": 30,
+      "criteria": [
+        "Reverse the supplied barrier.",
+        "Write one enabling sentence only."
+      ]
+    },
+    {
+      "id": "enable-3",
+      "type": "free",
+      "prompt": "Proposal: Employers should offer flexible hours.\n\nBarrier: Working parents may struggle to collect their children from school.",
+      "frame": "Providing X enables Y to Z.",
+      "timeSeconds": 30,
+      "criteria": [
+        "Reverse the supplied barrier.",
+        "Write one enabling sentence only."
+      ]
+    },
+    {
+      "id": "enable-4",
+      "type": "free",
+      "prompt": "Proposal: Libraries should offer free computer access.\n\nBarrier: Jobseekers without computers may struggle to apply for jobs online.",
+      "frame": "Providing X enables Y to Z.",
+      "timeSeconds": 30,
+      "criteria": [
+        "Reverse the supplied barrier.",
+        "Write one enabling sentence only."
+      ]
+    },
+    {
+      "id": "enable-5",
+      "type": "free",
+      "prompt": "Proposal: Hospitals should provide interpreters.\n\nBarrier: Patients with limited English may struggle to explain their symptoms.",
+      "frame": "Providing X enables Y to Z.",
+      "timeSeconds": 30,
+      "criteria": [
+        "Reverse the supplied barrier.",
+        "Write one enabling sentence only."
+      ]
+    },
+    {
+      "id": "enable-6",
+      "type": "free",
+      "prompt": "Proposal: Schools should provide lockers.\n\nBarrier: Pupils may struggle to store their belongings securely.",
+      "frame": "Providing X enables Y to Z.",
+      "timeSeconds": 30,
+      "criteria": [
+        "Reverse the supplied barrier.",
+        "Write one enabling sentence only."
+      ]
+    },
+    {
+      "id": "enable-7",
+      "type": "free",
+      "prompt": "Proposal: Councils should install benches along walking paths.\n\nBarrier: Older residents may struggle to rest during long walks.",
+      "frame": "Providing X enables Y to Z.",
+      "timeSeconds": 30,
+      "criteria": [
+        "Reverse the supplied barrier.",
+        "Write one enabling sentence only."
+      ]
+    },
+    {
+      "id": "enable-8",
+      "type": "free",
+      "prompt": "Proposal: Universities should offer evening classes.\n\nBarrier: Full-time workers may struggle to attend lectures during the day.",
+      "frame": "Providing X enables Y to Z.",
+      "timeSeconds": 30,
+      "criteria": [
+        "Reverse the supplied barrier.",
+        "Write one enabling sentence only."
+      ]
+    },
+    {
+      "id": "enable-9",
+      "type": "free",
+      "prompt": "Proposal: Supermarkets should offer home delivery.\n\nBarrier: People with limited mobility may struggle to obtain groceries.",
+      "frame": "Providing X enables Y to Z.",
+      "timeSeconds": 30,
+      "criteria": [
+        "Reverse the supplied barrier.",
+        "Write one enabling sentence only."
+      ]
+    },
+    {
+      "id": "enable-10",
+      "type": "free",
+      "prompt": "Proposal: Employers should provide protective gloves.\n\nBarrier: Workers may struggle to handle rough materials without injuring their hands.",
+      "frame": "Providing X enables Y to Z.",
+      "timeSeconds": 30,
+      "criteria": [
+        "Reverse the supplied barrier.",
+        "Write one enabling sentence only."
+      ]
+    },
+    {
+      "id": "enable-11",
+      "type": "free",
+      "prompt": "Proposal: Schools should provide drinking fountains.\n\nBarrier: Pupils may struggle to refill their water bottles.",
+      "frame": "Providing X enables Y to Z.",
+      "timeSeconds": 30,
+      "criteria": [
+        "Reverse the supplied barrier.",
+        "Write one enabling sentence only."
+      ]
+    },
+    {
+      "id": "enable-12",
+      "type": "free",
+      "prompt": "Proposal: Railway operators should publish live departure information.\n\nBarrier: Passengers may struggle to adjust their journeys when trains are delayed.",
+      "frame": "Providing X enables Y to Z.",
+      "timeSeconds": 30,
+      "criteria": [
+        "Reverse the supplied barrier.",
+        "Write one enabling sentence only."
+      ]
+    },
+    {
+      "id": "enable-13",
+      "type": "free",
+      "prompt": "Proposal: Community centres should offer affordable childcare.\n\nBarrier: Parents may struggle to return to work because of childcare costs.",
+      "frame": "Providing X enables Y to Z.",
+      "timeSeconds": 30,
+      "criteria": [
+        "Reverse the supplied barrier.",
+        "Write one enabling sentence only."
+      ]
+    },
+    {
+      "id": "enable-14",
+      "type": "free",
+      "prompt": "Proposal: Schools should provide extra mathematics lessons.\n\nBarrier: Some pupils may struggle to understand difficult mathematical concepts.",
+      "frame": "Providing X enables Y to Z.",
+      "timeSeconds": 30,
+      "criteria": [
+        "Reverse the supplied barrier.",
+        "Write one enabling sentence only."
+      ]
+    },
+    {
+      "id": "enable-15",
+      "type": "free",
+      "prompt": "Proposal: Councils should install street lighting.\n\nBarrier: Pedestrians may struggle to see obstacles at night.",
+      "frame": "Providing X enables Y to Z.",
+      "timeSeconds": 30,
+      "criteria": [
+        "Reverse the supplied barrier.",
+        "Write one enabling sentence only."
+      ]
+    },
+    {
+      "id": "enable-16",
+      "type": "free",
+      "prompt": "Proposal: Universities should provide grants.\n\nBarrier: Low-income students may struggle to pay tuition fees.",
+      "frame": "Providing X enables Y to Z.",
+      "timeSeconds": 30,
+      "criteria": [
+        "Reverse the supplied barrier.",
+        "Write one enabling sentence only."
+      ]
+    },
+    {
+      "id": "enable-17",
+      "type": "free",
+      "prompt": "Proposal: Employers should provide adjustable desks.\n\nBarrier: Workers may struggle to maintain a comfortable working posture.",
+      "frame": "Providing X enables Y to Z.",
+      "timeSeconds": 30,
+      "criteria": [
+        "Reverse the supplied barrier.",
+        "Write one enabling sentence only."
+      ]
+    },
+    {
+      "id": "enable-18",
+      "type": "free",
+      "prompt": "Proposal: Public pools should offer beginner swimming lessons.\n\nBarrier: Adults who cannot swim may struggle to learn safely.",
+      "frame": "Providing X enables Y to Z.",
+      "timeSeconds": 30,
+      "criteria": [
+        "Reverse the supplied barrier.",
+        "Write one enabling sentence only."
+      ]
+    },
+    {
+      "id": "enable-19",
+      "type": "free",
+      "prompt": "Proposal: Cities should provide separate cycle lanes.\n\nBarrier: Cyclists may struggle to travel safely alongside heavy traffic.",
+      "frame": "Providing X enables Y to Z.",
+      "timeSeconds": 30,
+      "criteria": [
+        "Reverse the supplied barrier.",
+        "Write one enabling sentence only."
+      ]
+    },
+    {
+      "id": "enable-20",
+      "type": "free",
+      "prompt": "Proposal: Schools should provide shaded playgrounds.\n\nBarrier: Children may struggle to play outdoors comfortably in hot weather.",
+      "frame": "Providing X enables Y to Z.",
+      "timeSeconds": 30,
+      "criteria": [
+        "Reverse the supplied barrier.",
+        "Write one enabling sentence only."
+      ]
+    },
+    {
+      "id": "enable-21",
+      "type": "free",
+      "prompt": "Proposal: Libraries should offer digital literacy classes.\n\nBarrier: Older adults may struggle to use online public services.",
+      "frame": "Providing X enables Y to Z.",
+      "timeSeconds": 30,
+      "criteria": [
+        "Reverse the supplied barrier.",
+        "Write one enabling sentence only."
+      ]
+    },
+    {
+      "id": "enable-22",
+      "type": "free",
+      "prompt": "Proposal: Hospitals should offer online appointment booking.\n\nBarrier: Patients may struggle to arrange appointments during working hours.",
+      "frame": "Providing X enables Y to Z.",
+      "timeSeconds": 30,
+      "criteria": [
+        "Reverse the supplied barrier.",
+        "Write one enabling sentence only."
+      ]
+    },
+    {
+      "id": "enable-23",
+      "type": "free",
+      "prompt": "Proposal: Councils should collect bulky household waste.\n\nBarrier: Residents without cars may struggle to dispose of old furniture.",
+      "frame": "Providing X enables Y to Z.",
+      "timeSeconds": 30,
+      "criteria": [
+        "Reverse the supplied barrier.",
+        "Write one enabling sentence only."
+      ]
+    },
+    {
+      "id": "enable-24",
+      "type": "free",
+      "prompt": "Proposal: Employers should provide written instructions.\n\nBarrier: New employees may struggle to remember unfamiliar procedures.",
+      "frame": "Providing X enables Y to Z.",
+      "timeSeconds": 30,
+      "criteria": [
+        "Reverse the supplied barrier.",
+        "Write one enabling sentence only."
+      ]
+    },
+    {
+      "id": "enable-25",
+      "type": "free",
+      "prompt": "Proposal: Schools should provide free breakfast.\n\nBarrier: Hungry pupils may struggle to concentrate during morning lessons.",
+      "frame": "Providing X enables Y to Z.",
+      "timeSeconds": 30,
+      "criteria": [
+        "Reverse the supplied barrier.",
+        "Write one enabling sentence only."
+      ]
+    },
+    {
+      "id": "enable-26",
+      "type": "free",
+      "prompt": "Proposal: Public transport operators should offer discounted monthly passes.\n\nBarrier: Low-income commuters may struggle to afford daily travel.",
+      "frame": "Providing X enables Y to Z.",
+      "timeSeconds": 30,
+      "criteria": [
+        "Reverse the supplied barrier.",
+        "Write one enabling sentence only."
+      ]
+    },
+    {
+      "id": "enable-27",
+      "type": "free",
+      "prompt": "Proposal: Community centres should offer language classes.\n\nBarrier: Newcomers may struggle to communicate with local residents.",
+      "frame": "Providing X enables Y to Z.",
+      "timeSeconds": 30,
+      "criteria": [
+        "Reverse the supplied barrier.",
+        "Write one enabling sentence only."
+      ]
+    },
+    {
+      "id": "enable-28",
+      "type": "free",
+      "prompt": "Proposal: Public buildings should install ramps.\n\nBarrier: Wheelchair users may struggle to enter buildings with steps.",
+      "frame": "Providing X enables Y to Z.",
+      "timeSeconds": 30,
+      "criteria": [
+        "Reverse the supplied barrier.",
+        "Write one enabling sentence only."
+      ]
+    },
+    {
+      "id": "enable-29",
+      "type": "free",
+      "prompt": "Proposal: Schools should provide sanitary products.\n\nBarrier: Some pupils may struggle to attend school during their periods.",
+      "frame": "Providing X enables Y to Z.",
+      "timeSeconds": 30,
+      "criteria": [
+        "Reverse the supplied barrier.",
+        "Write one enabling sentence only."
+      ]
+    },
+    {
+      "id": "enable-30",
+      "type": "free",
+      "prompt": "Proposal: Local councils should provide covered bus shelters.\n\nBarrier: Passengers may struggle to stay dry while waiting in the rain.",
+      "frame": "Providing X enables Y to Z.",
+      "timeSeconds": 30,
+      "criteria": [
+        "Reverse the supplied barrier.",
+        "Write one enabling sentence only."
+      ]
+    }
+  ]
+}
