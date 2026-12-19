@@ -1,0 +1,314 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "ielts-barrier-retrieval-01",
+  "title": "Barrier retrieval",
+  "tags": [
+    "IELTS",
+    "Writing"
+  ],
+  "sources": [
+    "Original IELTS-style sentence drills"
+  ],
+  "questions": [
+    {
+      "id": "labs",
+      "concept": "Barrier removal",
+      "type": "free",
+      "task": "application",
+      "prompt": "Schools should provide computer laboratories.\nWithout …, … may struggle to …",
+      "hint": "Think of a student whose family shares one phone.",
+      "modelAnswer": "Without school computers, some students may struggle to complete online assignments.",
+      "criteria": [
+        "Identify who faces the difficulty.",
+        "Name one concrete task made harder by the missing support.",
+        "Use one complete sentence. Equivalent plausible answers count."
+      ],
+      "timeSeconds": 30
+    },
+    {
+      "id": "museums",
+      "concept": "Barrier removal",
+      "type": "free",
+      "task": "application",
+      "prompt": "Schools should organise museum visits.\nWithout …, … may struggle to …",
+      "hint": "What can a photograph fail to show?",
+      "modelAnswer": "Without museum visits, students may struggle to appreciate the actual size of historical objects.",
+      "criteria": [
+        "Identify who faces the difficulty.",
+        "Name one concrete task made harder by the missing support.",
+        "Use one complete sentence. Equivalent plausible answers count."
+      ],
+      "timeSeconds": 30
+    },
+    {
+      "id": "exchange",
+      "concept": "Barrier removal",
+      "type": "free",
+      "task": "application",
+      "prompt": "Schools should offer international exchange programmes.\nWithout …, … may struggle to …",
+      "hint": "Consider what a textbook cannot reproduce.",
+      "modelAnswer": "Without exchange programmes, students may struggle to practise a foreign language in everyday situations.",
+      "criteria": [
+        "Identify who faces the difficulty.",
+        "Name one concrete task made harder by the missing support.",
+        "Use one complete sentence. Equivalent plausible answers count."
+      ],
+      "timeSeconds": 30
+    },
+    {
+      "id": "work",
+      "concept": "Barrier removal",
+      "type": "free",
+      "task": "application",
+      "prompt": "Schools should offer summer work placements.\nWithout …, … may struggle to …",
+      "hint": "Consider a teenager deciding on a career.",
+      "modelAnswer": "Without work placements, students may struggle to find out what a job is really like.",
+      "criteria": [
+        "Identify who faces the difficulty.",
+        "Name one concrete task made harder by the missing support.",
+        "Use one complete sentence. Equivalent plausible answers count."
+      ],
+      "timeSeconds": 30
+    },
+    {
+      "id": "subjects",
+      "concept": "Barrier removal",
+      "type": "free",
+      "task": "application",
+      "prompt": "Schools should let students choose some of their subjects.\nWithout …, … may struggle to …",
+      "hint": "Consider a pupil with a strong interest in one field.",
+      "modelAnswer": "Without some choice, students may struggle to study their favourite subjects in depth.",
+      "criteria": [
+        "Identify who faces the difficulty.",
+        "Name one concrete task made harder by the missing support.",
+        "Use one complete sentence. Equivalent plausible answers count."
+      ],
+      "timeSeconds": 30
+    },
+    {
+      "id": "late-bus",
+      "concept": "Barrier removal",
+      "type": "free",
+      "task": "application",
+      "prompt": "Schools should run a late bus after clubs finish.\nWithout …, … may struggle to …",
+      "hint": "Think about pupils who live far away.",
+      "modelAnswer": "Without a late bus, some pupils may struggle to attend after-school clubs.",
+      "criteria": [
+        "Identify who faces the difficulty.",
+        "Name one concrete task made harder by the missing support.",
+        "Use one complete sentence. Equivalent plausible answers count."
+      ],
+      "timeSeconds": 30
+    },
+    {
+      "id": "instruments",
+      "concept": "Barrier removal",
+      "type": "free",
+      "task": "application",
+      "prompt": "Schools should lend musical instruments to students.\nWithout …, … may struggle to …",
+      "hint": "Imagine a family with a tight budget.",
+      "modelAnswer": "Without borrowed instruments, some students may struggle to practise music at home.",
+      "criteria": [
+        "Identify who faces the difficulty.",
+        "Name one concrete task made harder by the missing support.",
+        "Use one complete sentence. Equivalent plausible answers count."
+      ],
+      "timeSeconds": 30
+    },
+    {
+      "id": "study",
+      "concept": "Barrier removal",
+      "type": "free",
+      "task": "application",
+      "prompt": "Schools should keep study rooms open after lessons.\nWithout …, … may struggle to …",
+      "hint": "Picture a pupil who shares a bedroom.",
+      "modelAnswer": "Without a quiet study room, some students may struggle to concentrate on homework.",
+      "criteria": [
+        "Identify who faces the difficulty.",
+        "Name one concrete task made harder by the missing support.",
+        "Use one complete sentence. Equivalent plausible answers count."
+      ],
+      "timeSeconds": 30
+    },
+    {
+      "id": "recordings",
+      "concept": "Barrier removal",
+      "type": "free",
+      "task": "application",
+      "prompt": "Teachers should record lessons for absent students.\nWithout …, … may struggle to …",
+      "hint": "Think of someone returning after an illness.",
+      "modelAnswer": "Without recordings, absent students may struggle to catch up on missed explanations.",
+      "criteria": [
+        "Identify who faces the difficulty.",
+        "Name one concrete task made harder by the missing support.",
+        "Use one complete sentence. Equivalent plausible answers count."
+      ],
+      "timeSeconds": 30
+    },
+    {
+      "id": "feedback",
+      "concept": "Barrier removal",
+      "type": "free",
+      "task": "application",
+      "prompt": "Teachers should give feedback before the final essay deadline.\nWithout …, … may struggle to …",
+      "hint": "Think about when a student can still change the essay.",
+      "modelAnswer": "Without early feedback, students may struggle to spot weaknesses before submitting their essays.",
+      "criteria": [
+        "Identify who faces the difficulty.",
+        "Name one concrete task made harder by the missing support.",
+        "Use one complete sentence. Equivalent plausible answers count."
+      ],
+      "timeSeconds": 30
+    },
+    {
+      "id": "rosters",
+      "concept": "Barrier removal",
+      "type": "free",
+      "task": "application",
+      "prompt": "Employers should publish shift schedules two weeks ahead.\nWithout …, … may struggle to …",
+      "hint": "Think about a parent with changing shifts.",
+      "modelAnswer": "Without advance notice, workers may struggle to arrange childcare.",
+      "criteria": [
+        "Identify who faces the difficulty.",
+        "Name one concrete task made harder by the missing support.",
+        "Use one complete sentence. Equivalent plausible answers count."
+      ],
+      "timeSeconds": 30
+    },
+    {
+      "id": "mentor",
+      "concept": "Barrier removal",
+      "type": "free",
+      "task": "application",
+      "prompt": "Employers should assign mentors to new staff.\nWithout …, … may struggle to …",
+      "hint": "Imagine a first day with unfamiliar software.",
+      "modelAnswer": "Without a mentor, new staff may struggle to learn the company's procedures.",
+      "criteria": [
+        "Identify who faces the difficulty.",
+        "Name one concrete task made harder by the missing support.",
+        "Use one complete sentence. Equivalent plausible answers count."
+      ],
+      "timeSeconds": 30
+    },
+    {
+      "id": "training",
+      "concept": "Barrier removal",
+      "type": "free",
+      "task": "application",
+      "prompt": "Employers should offer paid time for training.\nWithout …, … may struggle to …",
+      "hint": "Consider a worker with a second job.",
+      "modelAnswer": "Without paid training time, employees may struggle to attend courses without losing income.",
+      "criteria": [
+        "Identify who faces the difficulty.",
+        "Name one concrete task made harder by the missing support.",
+        "Use one complete sentence. Equivalent plausible answers count."
+      ],
+      "timeSeconds": 30
+    },
+    {
+      "id": "captions",
+      "concept": "Barrier removal",
+      "type": "free",
+      "task": "application",
+      "prompt": "Event organisers should provide live captions at talks.\nWithout …, … may struggle to …",
+      "hint": "Think about a noisy auditorium.",
+      "modelAnswer": "Without captions, some audience members may struggle to follow the speaker.",
+      "criteria": [
+        "Identify who faces the difficulty.",
+        "Name one concrete task made harder by the missing support.",
+        "Use one complete sentence. Equivalent plausible answers count."
+      ],
+      "timeSeconds": 30
+    },
+    {
+      "id": "bikes",
+      "concept": "Barrier removal",
+      "type": "free",
+      "task": "application",
+      "prompt": "Railway stations should provide secure bicycle parking.\nWithout …, … may struggle to …",
+      "hint": "Consider the hours a commuter spends away from the station.",
+      "modelAnswer": "Without secure parking, cyclists may struggle to leave their bikes safely while travelling.",
+      "criteria": [
+        "Identify who faces the difficulty.",
+        "Name one concrete task made harder by the missing support.",
+        "Use one complete sentence. Equivalent plausible answers count."
+      ],
+      "timeSeconds": 30
+    },
+    {
+      "id": "translation",
+      "concept": "Barrier removal",
+      "type": "free",
+      "task": "application",
+      "prompt": "Local councils should translate important notices into several languages.\nWithout …, … may struggle to …",
+      "hint": "Consider someone who has recently moved to the area.",
+      "modelAnswer": "Without translations, some residents may struggle to understand changes to local services.",
+      "criteria": [
+        "Identify who faces the difficulty.",
+        "Name one concrete task made harder by the missing support.",
+        "Use one complete sentence. Equivalent plausible answers count."
+      ],
+      "timeSeconds": 30
+    },
+    {
+      "id": "map",
+      "concept": "Barrier removal",
+      "type": "free",
+      "task": "application",
+      "prompt": "Parks should display a map at each entrance.\nWithout …, … may struggle to …",
+      "hint": "Think of a first-time visitor with no phone signal.",
+      "modelAnswer": "Without maps, visitors may struggle to find a suitable walking route.",
+      "criteria": [
+        "Identify who faces the difficulty.",
+        "Name one concrete task made harder by the missing support.",
+        "Use one complete sentence. Equivalent plausible answers count."
+      ],
+      "timeSeconds": 30
+    },
+    {
+      "id": "cash",
+      "concept": "Barrier removal",
+      "type": "free",
+      "task": "application",
+      "prompt": "Ticket machines should accept cash as well as cards.\nWithout …, … may struggle to …",
+      "hint": "Think about who can use a card-only machine.",
+      "modelAnswer": "Without a cash option, passengers without bank cards may struggle to buy tickets.",
+      "criteria": [
+        "Identify who faces the difficulty.",
+        "Name one concrete task made harder by the missing support.",
+        "Use one complete sentence. Equivalent plausible answers count."
+      ],
+      "timeSeconds": 30
+    },
+    {
+      "id": "tools",
+      "concept": "Barrier removal",
+      "type": "free",
+      "task": "application",
+      "prompt": "Libraries should lend basic tools for home repairs.\nWithout …, … may struggle to …",
+      "hint": "Think about a tool needed only once.",
+      "modelAnswer": "Without access to borrowed tools, residents may struggle to make small repairs affordably.",
+      "criteria": [
+        "Identify who faces the difficulty.",
+        "Name one concrete task made harder by the missing support.",
+        "Use one complete sentence. Equivalent plausible answers count."
+      ],
+      "timeSeconds": 30
+    },
+    {
+      "id": "rehearsal",
+      "concept": "Barrier removal",
+      "type": "free",
+      "task": "application",
+      "prompt": "Community theatres should offer low-cost rehearsal rooms.\nWithout …, … may struggle to …",
+      "hint": "Imagine a theatre group with ten actors and a small budget.",
+      "modelAnswer": "Without affordable rehearsal rooms, local groups may struggle to practise together regularly.",
+      "criteria": [
+        "Identify who faces the difficulty.",
+        "Name one concrete task made harder by the missing support.",
+        "Use one complete sentence. Equivalent plausible answers count."
+      ],
+      "timeSeconds": 30
+    }
+  ]
+}
