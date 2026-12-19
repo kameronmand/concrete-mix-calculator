@@ -1,0 +1,435 @@
+{
+  "schemaVersion": "1.0",
+  "bankId": "ielts-barrier-removal-02",
+  "title": "CAN — Barrier and removal",
+  "tags": [
+    "IELTS",
+    "Writing",
+    "CAN"
+  ],
+  "sources": [
+    "Original IELTS-style drills"
+  ],
+  "questions": [
+    {
+      "id": "can-01",
+      "type": "free",
+      "concept": "Barrier and removal",
+      "task": "application",
+      "prompt": "Public libraries should offer free internet access.",
+      "frame": "Y may struggle to Z.\nProviding X enables Y to Z.",
+      "timeSeconds": 60,
+      "criteria": [
+        "Identify one specific barrier.",
+        "Show how the proposed support removes or reduces that same barrier.",
+        "Stop after two sentences."
+      ]
+    },
+    {
+      "id": "can-02",
+      "type": "free",
+      "concept": "Barrier and removal",
+      "task": "application",
+      "prompt": "Hospitals should provide interpreters for patients.",
+      "frame": "Y may struggle to Z.\nProviding X enables Y to Z.",
+      "timeSeconds": 60,
+      "criteria": [
+        "Identify one specific barrier.",
+        "Show how the proposed support removes or reduces that same barrier.",
+        "Stop after two sentences."
+      ]
+    },
+    {
+      "id": "can-03",
+      "type": "free",
+      "concept": "Barrier and removal",
+      "task": "application",
+      "prompt": "Employers should offer flexible starting times.",
+      "frame": "Y may struggle to Z.\nProviding X enables Y to Z.",
+      "timeSeconds": 60,
+      "criteria": [
+        "Identify one specific barrier.",
+        "Show how the proposed support removes or reduces that same barrier.",
+        "Stop after two sentences."
+      ]
+    },
+    {
+      "id": "can-04",
+      "type": "free",
+      "concept": "Barrier and removal",
+      "task": "application",
+      "prompt": "Cities should install ramps at public buildings.",
+      "frame": "Y may struggle to Z.\nProviding X enables Y to Z.",
+      "timeSeconds": 60,
+      "criteria": [
+        "Identify one specific barrier.",
+        "Show how the proposed support removes or reduces that same barrier.",
+        "Stop after two sentences."
+      ]
+    },
+    {
+      "id": "can-05",
+      "type": "free",
+      "concept": "Barrier and removal",
+      "task": "application",
+      "prompt": "Schools should provide free breakfast to pupils.",
+      "frame": "Y may struggle to Z.\nProviding X enables Y to Z.",
+      "timeSeconds": 60,
+      "criteria": [
+        "Identify one specific barrier.",
+        "Show how the proposed support removes or reduces that same barrier.",
+        "Stop after two sentences."
+      ]
+    },
+    {
+      "id": "can-06",
+      "type": "free",
+      "concept": "Barrier and removal",
+      "task": "application",
+      "prompt": "Universities should offer evening courses.",
+      "frame": "Y may struggle to Z.\nProviding X enables Y to Z.",
+      "timeSeconds": 60,
+      "criteria": [
+        "Identify one specific barrier.",
+        "Show how the proposed support removes or reduces that same barrier.",
+        "Stop after two sentences."
+      ]
+    },
+    {
+      "id": "can-07",
+      "type": "free",
+      "concept": "Barrier and removal",
+      "task": "application",
+      "prompt": "Local councils should provide covered bus shelters.",
+      "frame": "Y may struggle to Z.\nProviding X enables Y to Z.",
+      "timeSeconds": 60,
+      "criteria": [
+        "Identify one specific barrier.",
+        "Show how the proposed support removes or reduces that same barrier.",
+        "Stop after two sentences."
+      ]
+    },
+    {
+      "id": "can-08",
+      "type": "free",
+      "concept": "Barrier and removal",
+      "task": "application",
+      "prompt": "Schools should lend textbooks to students.",
+      "frame": "Y may struggle to Z.\nProviding X enables Y to Z.",
+      "timeSeconds": 60,
+      "criteria": [
+        "Identify one specific barrier.",
+        "Show how the proposed support removes or reduces that same barrier.",
+        "Stop after two sentences."
+      ]
+    },
+    {
+      "id": "can-09",
+      "type": "free",
+      "concept": "Barrier and removal",
+      "task": "application",
+      "prompt": "Employers should provide protective clothing.",
+      "frame": "Y may struggle to Z.\nProviding X enables Y to Z.",
+      "timeSeconds": 60,
+      "criteria": [
+        "Identify one specific barrier.",
+        "Show how the proposed support removes or reduces that same barrier.",
+        "Stop after two sentences."
+      ]
+    },
+    {
+      "id": "can-10",
+      "type": "free",
+      "concept": "Barrier and removal",
+      "task": "application",
+      "prompt": "Public swimming pools should offer beginner lessons.",
+      "frame": "Y may struggle to Z.\nProviding X enables Y to Z.",
+      "timeSeconds": 60,
+      "criteria": [
+        "Identify one specific barrier.",
+        "Show how the proposed support removes or reduces that same barrier.",
+        "Stop after two sentences."
+      ]
+    },
+    {
+      "id": "can-11",
+      "type": "free",
+      "concept": "Barrier and removal",
+      "task": "application",
+      "prompt": "Train operators should provide real-time delay information.",
+      "frame": "Y may struggle to Z.\nProviding X enables Y to Z.",
+      "timeSeconds": 60,
+      "criteria": [
+        "Identify one specific barrier.",
+        "Show how the proposed support removes or reduces that same barrier.",
+        "Stop after two sentences."
+      ]
+    },
+    {
+      "id": "can-12",
+      "type": "free",
+      "concept": "Barrier and removal",
+      "task": "application",
+      "prompt": "Community centres should offer affordable childcare.",
+      "frame": "Y may struggle to Z.\nProviding X enables Y to Z.",
+      "timeSeconds": 60,
+      "criteria": [
+        "Identify one specific barrier.",
+        "Show how the proposed support removes or reduces that same barrier.",
+        "Stop after two sentences."
+      ]
+    },
+    {
+      "id": "can-13",
+      "type": "free",
+      "concept": "Barrier and removal",
+      "task": "application",
+      "prompt": "Schools should provide lockers for pupils.",
+      "frame": "Y may struggle to Z.\nProviding X enables Y to Z.",
+      "timeSeconds": 60,
+      "criteria": [
+        "Identify one specific barrier.",
+        "Show how the proposed support removes or reduces that same barrier.",
+        "Stop after two sentences."
+      ]
+    },
+    {
+      "id": "can-14",
+      "type": "free",
+      "concept": "Barrier and removal",
+      "task": "application",
+      "prompt": "Local councils should install street lighting on walking paths.",
+      "frame": "Y may struggle to Z.\nProviding X enables Y to Z.",
+      "timeSeconds": 60,
+      "criteria": [
+        "Identify one specific barrier.",
+        "Show how the proposed support removes or reduces that same barrier.",
+        "Stop after two sentences."
+      ]
+    },
+    {
+      "id": "can-15",
+      "type": "free",
+      "concept": "Barrier and removal",
+      "task": "application",
+      "prompt": "Universities should offer career counselling.",
+      "frame": "Y may struggle to Z.\nProviding X enables Y to Z.",
+      "timeSeconds": 60,
+      "criteria": [
+        "Identify one specific barrier.",
+        "Show how the proposed support removes or reduces that same barrier.",
+        "Stop after two sentences."
+      ]
+    },
+    {
+      "id": "can-16",
+      "type": "free",
+      "concept": "Barrier and removal",
+      "task": "application",
+      "prompt": "Employers should provide written instructions for new procedures.",
+      "frame": "Y may struggle to Z.\nProviding X enables Y to Z.",
+      "timeSeconds": 60,
+      "criteria": [
+        "Identify one specific barrier.",
+        "Show how the proposed support removes or reduces that same barrier.",
+        "Stop after two sentences."
+      ]
+    },
+    {
+      "id": "can-17",
+      "type": "free",
+      "concept": "Barrier and removal",
+      "task": "application",
+      "prompt": "Supermarkets should offer home delivery.",
+      "frame": "Y may struggle to Z.\nProviding X enables Y to Z.",
+      "timeSeconds": 60,
+      "criteria": [
+        "Identify one specific barrier.",
+        "Show how the proposed support removes or reduces that same barrier.",
+        "Stop after two sentences."
+      ]
+    },
+    {
+      "id": "can-18",
+      "type": "free",
+      "concept": "Barrier and removal",
+      "task": "application",
+      "prompt": "Schools should offer extra mathematics lessons.",
+      "frame": "Y may struggle to Z.\nProviding X enables Y to Z.",
+      "timeSeconds": 60,
+      "criteria": [
+        "Identify one specific barrier.",
+        "Show how the proposed support removes or reduces that same barrier.",
+        "Stop after two sentences."
+      ]
+    },
+    {
+      "id": "can-19",
+      "type": "free",
+      "concept": "Barrier and removal",
+      "task": "application",
+      "prompt": "Public buildings should provide accessible toilets.",
+      "frame": "Y may struggle to Z.\nProviding X enables Y to Z.",
+      "timeSeconds": 60,
+      "criteria": [
+        "Identify one specific barrier.",
+        "Show how the proposed support removes or reduces that same barrier.",
+        "Stop after two sentences."
+      ]
+    },
+    {
+      "id": "can-20",
+      "type": "free",
+      "concept": "Barrier and removal",
+      "task": "application",
+      "prompt": "Cities should provide separate cycling lanes.",
+      "frame": "Y may struggle to Z.\nProviding X enables Y to Z.",
+      "timeSeconds": 60,
+      "criteria": [
+        "Identify one specific barrier.",
+        "Show how the proposed support removes or reduces that same barrier.",
+        "Stop after two sentences."
+      ]
+    },
+    {
+      "id": "can-21",
+      "type": "free",
+      "concept": "Barrier and removal",
+      "task": "application",
+      "prompt": "Local councils should offer free collection of bulky household waste.",
+      "frame": "Y may struggle to Z.\nProviding X enables Y to Z.",
+      "timeSeconds": 60,
+      "criteria": [
+        "Identify one specific barrier.",
+        "Show how the proposed support removes or reduces that same barrier.",
+        "Stop after two sentences."
+      ]
+    },
+    {
+      "id": "can-22",
+      "type": "free",
+      "concept": "Barrier and removal",
+      "task": "application",
+      "prompt": "Hospitals should allow patients to book appointments online.",
+      "frame": "Y may struggle to Z.\nProviding X enables Y to Z.",
+      "timeSeconds": 60,
+      "criteria": [
+        "Identify one specific barrier.",
+        "Show how the proposed support removes or reduces that same barrier.",
+        "Stop after two sentences."
+      ]
+    },
+    {
+      "id": "can-23",
+      "type": "free",
+      "concept": "Barrier and removal",
+      "task": "application",
+      "prompt": "Schools should provide free sanitary products.",
+      "frame": "Y may struggle to Z.\nProviding X enables Y to Z.",
+      "timeSeconds": 60,
+      "criteria": [
+        "Identify one specific barrier.",
+        "Show how the proposed support removes or reduces that same barrier.",
+        "Stop after two sentences."
+      ]
+    },
+    {
+      "id": "can-24",
+      "type": "free",
+      "concept": "Barrier and removal",
+      "task": "application",
+      "prompt": "Employers should offer remote working where possible.",
+      "frame": "Y may struggle to Z.\nProviding X enables Y to Z.",
+      "timeSeconds": 60,
+      "criteria": [
+        "Identify one specific barrier.",
+        "Show how the proposed support removes or reduces that same barrier.",
+        "Stop after two sentences."
+      ]
+    },
+    {
+      "id": "can-25",
+      "type": "free",
+      "concept": "Barrier and removal",
+      "task": "application",
+      "prompt": "Community centres should offer language classes for newcomers.",
+      "frame": "Y may struggle to Z.\nProviding X enables Y to Z.",
+      "timeSeconds": 60,
+      "criteria": [
+        "Identify one specific barrier.",
+        "Show how the proposed support removes or reduces that same barrier.",
+        "Stop after two sentences."
+      ]
+    },
+    {
+      "id": "can-26",
+      "type": "free",
+      "concept": "Barrier and removal",
+      "task": "application",
+      "prompt": "Public transport operators should offer discounted monthly passes.",
+      "frame": "Y may struggle to Z.\nProviding X enables Y to Z.",
+      "timeSeconds": 60,
+      "criteria": [
+        "Identify one specific barrier.",
+        "Show how the proposed support removes or reduces that same barrier.",
+        "Stop after two sentences."
+      ]
+    },
+    {
+      "id": "can-27",
+      "type": "free",
+      "concept": "Barrier and removal",
+      "task": "application",
+      "prompt": "Schools should provide shaded outdoor areas.",
+      "frame": "Y may struggle to Z.\nProviding X enables Y to Z.",
+      "timeSeconds": 60,
+      "criteria": [
+        "Identify one specific barrier.",
+        "Show how the proposed support removes or reduces that same barrier.",
+        "Stop after two sentences."
+      ]
+    },
+    {
+      "id": "can-28",
+      "type": "free",
+      "concept": "Barrier and removal",
+      "task": "application",
+      "prompt": "Local councils should provide public charging points for electric vehicles.",
+      "frame": "Y may struggle to Z.\nProviding X enables Y to Z.",
+      "timeSeconds": 60,
+      "criteria": [
+        "Identify one specific barrier.",
+        "Show how the proposed support removes or reduces that same barrier.",
+        "Stop after two sentences."
+      ]
+    },
+    {
+      "id": "can-29",
+      "type": "free",
+      "concept": "Barrier and removal",
+      "task": "application",
+      "prompt": "Universities should provide grants for low-income students.",
+      "frame": "Y may struggle to Z.\nProviding X enables Y to Z.",
+      "timeSeconds": 60,
+      "criteria": [
+        "Identify one specific barrier.",
+        "Show how the proposed support removes or reduces that same barrier.",
+        "Stop after two sentences."
+      ]
+    },
+    {
+      "id": "can-30",
+      "type": "free",
+      "concept": "Barrier and removal",
+      "task": "application",
+      "prompt": "Employers should provide adjustable desks.",
+      "frame": "Y may struggle to Z.\nProviding X enables Y to Z.",
+      "timeSeconds": 60,
+      "criteria": [
+        "Identify one specific barrier.",
+        "Show how the proposed support removes or reduces that same barrier.",
+        "Stop after two sentences."
+      ]
+    }
+  ]
+}
